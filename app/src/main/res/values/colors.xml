@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores Institucionales UPDS -->
+    <color name="upds_blue">#1E3A8A</color>
+    <color name="upds_red">#DC2626</color>
+    <color name="upds_green">#059669</color>
+    <color name="upds_white">#F8FAFC</color>
+    
+    <!-- Variaciones de colores institucionales -->
+    <color name="upds_blue_light">#3B82F6</color>
+    <color name="upds_red_light">#EF4444</color>
+    <color name="upds_green_light">#10B981</color>
+    
+    <!-- Colores del sistema -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Colores de la aplicación -->
+    <color name="primary">@color/upds_blue</color>
+    <color name="primary_variant">@color/upds_blue_light</color>
+    <color name="secondary">@color/upds_green</color>
+    <color name="secondary_variant">@color/upds_green_light</color>
+    <color name="accent">@color/upds_red</color>
+    <color name="accent_variant">@color/upds_red_light</color>
+    <color name="background">@color/upds_white</color>
+</resources>

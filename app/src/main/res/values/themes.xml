@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme - Siempre en modo claro para mostrar los colores institucionales UPDS -->
+    <style name="Theme.BuscadorDeLibros" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Colores institucionales UPDS -->
+        <item name="android:colorPrimary">@color/upds_blue</item>
+        <item name="android:colorPrimaryDark">@color/upds_blue</item>
+        <item name="android:colorAccent">@color/upds_red</item>
+        
+        <!-- Status bar y navigation bar siempre en colores UPDS -->
+        <item name="android:statusBarColor">@color/upds_blue</item>
+        <item name="android:navigationBarColor">@color/upds_white</item>
+    </style>
+</resources>
